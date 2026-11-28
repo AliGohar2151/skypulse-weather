@@ -127,11 +127,17 @@ html {
 body {
     font-family: var(--font-main);
     color: var(--text-primary);
-    background: var(--theme-bg-gradient);
+    background: var(--theme-bg-gradient) !important;
+    background-image: var(--theme-bg-gradient) !important;
     min-height: 100vh;
     overflow-x: hidden;
     position: relative;
     transition: background 0.8s ease-in-out;
+}
+
+svg {
+    display: inline-block;
+    vertical-align: middle;
 }
 
 /* Background Animated Ambient Lights */
