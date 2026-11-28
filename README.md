@@ -1,15 +1,15 @@
-# Atmosphere • Weather Intelligence Dashboard ⛅
+# SkyPulse • Weather Intelligence Dashboard ⛅
 
-An upgraded, responsive, real-time weather dashboard built with modern Vanilla JavaScript, CSS variables, and OpenWeatherMap APIs. Features dynamic weather-adaptive glassmorphism, 24-hour hourly projections, 5-day forecasts, geolocation support, and customizable API settings.
+A modern, responsive, real-time weather dashboard built with Vanilla JavaScript, CSS custom properties, and OpenWeatherMap APIs. Features dynamic weather-adaptive glassmorphism, 24-hour hourly projections, 5-day forecasts, geolocation support, and customizable API settings.
 
-[![Live Demo](https://img.shields.io/badge/Demo-Live%20Preview-brightgreen)](https://aligohar2151.github.io/PRODIGY_WD_05/)
+[![Live Demo](https://img.shields.io/badge/Demo-Live%20Preview-brightgreen)](https://aligohar2151.github.io/skypulse-weather/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
 
 ## ✨ Features
 
-- **Dynamic Weather-Adaptive Themes**: The UI background gradients and ambient lighting automatically adapt to current weather conditions (Clear Day/Night, Rain, Thunderstorm, Snow, Clouds, Mist/Fog).
+- **Dynamic Weather-Adaptive Themes**: Background gradients and ambient glow automatically adapt to current weather conditions (Clear Day/Night, Rain, Thunderstorm, Snow, Clouds, Mist/Fog).
 - **24-Hour Hourly Forecast**: Interactive horizontal slider displaying 3-hour interval temperature and precipitation probability.
 - **5-Day Outlook**: Daily temperature range indicators (min/max), weather condition descriptions, and vector iconography.
 - **Comprehensive Telemetry Bento**:
@@ -40,8 +40,8 @@ An upgraded, responsive, real-time weather dashboard built with modern Vanilla J
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/AliGohar2151/PRODIGY_WD_05.git
-cd PRODIGY_WD_05
+git clone https://github.com/AliGohar2151/skypulse-weather.git
+cd skypulse-weather
 ```
 
 ### 2. Run locally
@@ -69,7 +69,7 @@ To use your own OpenWeatherMap API key:
 ## 🗂️ Project Structure
 
 ```
-PRODIGY_WD_05/
+skypulse-weather/
 ├── index.html        # Semantic dashboard structure & modals
 ├── style.css         # Adaptive themes, glassmorphism, responsive grid
 ├── script.js         # API integration, state management, renderers

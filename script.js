@@ -1,5 +1,5 @@
 /**
- * Atmosphere Weather Dashboard
+ * SkyPulse Weather Dashboard
  * Architecture: Modular Vanilla JavaScript (ES6+)
  * Author: Ali Gohar
  */
@@ -13,9 +13,9 @@ const CONFIG = {
     DEFAULT_API_KEY: '23008f292c22ab5609c21fe9abbb56e6',
     BASE_URL: 'https://api.openweathermap.org/data/2.5',
     STORAGE_KEYS: {
-        API_KEY: 'atmosphere_custom_api_key',
-        RECENT_SEARCHES: 'atmosphere_recent_searches',
-        UNIT: 'atmosphere_preferred_unit'
+        API_KEY: 'skypulse_custom_api_key',
+        RECENT_SEARCHES: 'skypulse_recent_searches',
+        UNIT: 'skypulse_preferred_unit'
     },
     DEFAULT_CITY: 'London',
     MAX_RECENT_SEARCHES: 6
